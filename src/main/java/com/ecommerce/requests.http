@@ -1,0 +1,12 @@
+###
+GET http://localhost:8080/api/categories
+Accept: application/json
+
+###
+POST http://localhost:8080/api/categories
+Content-Type: application/json
+
+{
+  "category_name": "Electronics",
+  "description": "Electronic products"
+}
