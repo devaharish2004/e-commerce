@@ -17,7 +17,8 @@ public class CategoryController {
 
     @PostMapping
     public Category createCategory(@RequestBody Category category) {
-        System.out.println(category);
+        System.out.println("Name: " + category.getCategoryName());
+        System.out.println("Description: " + category.getDescription());
         return categoryService.createCategory(category);
     }
 
