@@ -17,7 +17,7 @@ import java.util.UUID;
 public class CartItem {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private UUID cart_item_id;
+    private UUID cartItemId;
 
     @ManyToOne
     @JoinColumn(name = "cart_id")

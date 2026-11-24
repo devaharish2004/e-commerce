@@ -17,12 +17,12 @@ import java.util.UUID;
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private UUID product_id;
+    private UUID productId;
 
-    private String product_name;
+    private String productName;
     private String description;
     private double price;
-    private int stock_quantity;
+    private int stockQuantity;
 
     @ManyToOne
     @JoinColumn(name = "category_id")

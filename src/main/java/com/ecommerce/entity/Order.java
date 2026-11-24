@@ -19,7 +19,7 @@ import java.util.UUID;
 public class Order {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    private UUID order_id;
+    private UUID orderId;
 
     @ManyToOne
     @JoinColumn(name = "user_id")
