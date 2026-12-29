@@ -5,6 +5,7 @@ import com.ecommerce.service.CategoryService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/categories")
@@ -25,6 +26,11 @@ public class CategoryController {
     @GetMapping
     public List<Category> getAllCategories() {
         return categoryService.getAllCategories();
+    }
+
+    @GetMapping("/{categoryId}")
+    public Category getCategoryById(@PathVariable UUID categoryId) {
+        return categoryService.getCategoryById(categoryId);
     }
 
 }

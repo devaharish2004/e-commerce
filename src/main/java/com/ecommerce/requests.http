@@ -12,3 +12,10 @@ Content-Type: application/json
 }
 
 ###
+GET http://localhost:8080/api/categories/b189f9fd-f706-4a83-bc67-0d2bc8e2756c
+Accept: application/json
+
+###
+# An ID that does not exist should return 404 with an ErrorResponse body.
+GET http://localhost:8080/api/categories/ffffffff-ffff-ffff-ffff-ffffffffffff
+Accept: application/json
